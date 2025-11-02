@@ -1,0 +1,102 @@
+{
+  "adult": false,
+  "backdrop_path": "/Af7pXEpLHEZrua5qoJrYr1b6gmk.jpg",
+  "created_by": [],
+  "episode_run_time": [60],
+  "first_air_date": "2001-09-04",
+  "genres": [
+    {
+      "id": 10764,
+      "name": "Reality"
+    }
+  ],
+  "homepage": "",
+  "id": 1575,
+  "in_production": false,
+  "languages": ["en"],
+  "last_air_date": "2001-12-30",
+  "last_episode_to_air": {
+    "id": 80907,
+    "name": "Drop 2 (3)",
+    "overview": "",
+    "vote_average": 0,
+    "vote_count": 0,
+    "air_date": "2001-12-30",
+    "episode_number": 6,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 60,
+    "season_number": 1,
+    "show_id": 1575,
+    "still_path": null
+  },
+  "name": "Lost",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 6,
+      "logo_path": "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+      "name": "NBC",
+      "origin_country": "US"
+    }
+  ],
+  "number_of_episodes": 5,
+  "number_of_seasons": 1,
+  "origin_country": ["GB", "US"],
+  "original_language": "en",
+  "original_name": "Lost",
+  "overview": "Lost is a reality television show screened in the United States and United Kingdom in late 2001. It was a game show in a race format where teams raced around the world with few or no resources.",
+  "popularity": 0.7732,
+  "poster_path": "/58IGb9sLVc2LPFACaTZxX11Raoi.jpg",
+  "production_companies": [
+    {
+      "id": 7928,
+      "logo_path": "/tsa8zFtAIHlOJjL5G4fe75bBeCP.png",
+      "name": "NBC Studios",
+      "origin_country": "US"
+    },
+    {
+      "id": 65126,
+      "logo_path": null,
+      "name": "Conaco",
+      "origin_country": "US"
+    },
+    {
+      "id": 65249,
+      "logo_path": null,
+      "name": "Jumbolaya Productions",
+      "origin_country": ""
+    },
+    {
+      "id": 5778,
+      "logo_path": "/2loyoQweDxvotH3AknfL2zhsthg.png",
+      "name": "Channel 4 Television",
+      "origin_country": "GB"
+    }
+  ],
+  "production_countries": [],
+  "seasons": [
+    {
+      "air_date": "2001-09-05",
+      "episode_count": 5,
+      "id": 4332,
+      "name": "Season 1",
+      "overview": "",
+      "poster_path": null,
+      "season_number": 1,
+      "vote_average": 5
+    }
+  ],
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "",
+  "type": "Reality",
+  "vote_average": 0,
+  "vote_count": 0
+}
